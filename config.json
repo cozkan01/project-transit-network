@@ -1,0 +1,13 @@
+{
+  "stations": ["Uptown", "Midtown", "Downtown", "Eastside", "Westside"],
+  "sources": ["Uptown", "Westside"],
+  "sinks": ["Downtown", "Eastside"],
+  "routes": [
+    {"from": "Uptown", "to": "Midtown", "capacity": 150, "time": 5},
+    {"from": "Westside", "to": "Midtown", "capacity": 100, "time": 8},
+    {"from": "Midtown", "to": "Downtown", "capacity": 120, "time": 10},
+    {"from": "Midtown", "to": "Eastside", "capacity": 80, "time": 7},
+    {"from": "Uptown", "to": "Eastside", "capacity": 50, "time": 12},
+    {"from": "Westside", "to": "Downtown", "capacity": 60, "time": 15}
+  ]
+}
